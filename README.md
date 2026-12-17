@@ -3,12 +3,7 @@
   <h1>🎮 MECHATRIX</h1>
   <p><b>A modern, feature-packed C++17 & raylib arcade Tetris game</b></p>
 
-  ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-  ![raylib](https://img.shields.io/badge/raylib-5.0-EA2845?style=for-the-badge&logo=raylib&logoColor=white)
-  ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-  ![Status](https://img.shields.io/badge/Status-Completed-2EA043?style=for-the-badge)
-</div>
-
+ 
 ---
 
 ## ✨ Key Features
