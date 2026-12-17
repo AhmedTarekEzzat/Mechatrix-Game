@@ -57,13 +57,3 @@
 2. Ensure **raylib** is linked in your project configuration (or installed via vcpkg).
 3. Select **Release | x64** and build the solution (`Ctrl + Shift + B`).
 4. Make sure `Font/`, `Sounds/`, `icon.png`, and `intro.png` are in the same working directory as the executable.
-
----
-
-## 👨‍💻 Development Team — ECU++ GAMES
-
-Developed as an Advanced Programming project at the **Faculty of Engineering and Technology, Egyptian Chinese University (ECU)** — *Group G1-2*.
-
-- **Ahmed Tarek**
-- **Ahmed Hassan**
-- **Alaa Hussein**
